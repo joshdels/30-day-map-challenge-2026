@@ -883,6 +883,39 @@ export const days: Partial<Record<number, DayContent>> = {
     ],
     publishedAt: "2026-11-29",
   },
+  30: {
+    dek: "The archipelago, remembered by hand.",
+    note: "A freehand map of the Philippines drawn in a lined notebook—an imperfect, personal outline made with nothing more than pen, paper, and memory.",
+    figLabel: "DRAWING / ANALOGUE — PHILIPPINES BY HAND",
+    caption:
+      "A pen-and-paper map of the Philippines, drawn freehand in a notebook on 30 November 2026, with the major island groups, scattered islets, and a hand-drawn compass rose.",
+    media: {
+      kind: "image",
+      src: "/days/30-pen-and-paper.jpg",
+      alt: "Photograph of a lined notebook page with a freehand pen drawing of the Philippines. Luzon, the Visayas, Mindanao, Palawan, smaller islands, and a compass rose are sketched in black ink; the page is signed Joshua and dated November 30, 2026.",
+      width: 1536,
+      height: 2048,
+      credit: {
+        source: "Original pen-and-paper drawing and photograph by Joshua",
+        license: "Copyright Joshua, 2026",
+        retrieved: "2026-11-30",
+        coverage: "Philippines, national",
+        fields: "Freehand island outlines and compass rose",
+        transformations:
+          "Original notebook photograph published as supplied; no geographic tracing, digital redrawing, or image manipulation.",
+      },
+    },
+    essay: [
+      {
+        heading: "Close the laptop.",
+        body: "After twenty-nine days of points, pixels, satellite imagery, data layers, and interactive tools, the final prompt asks for the simplest materials: a pen and a page. The Philippines appears here without a basemap or coordinates, drawn from memory as a sequence of familiar shapes—Luzon above, Mindanao below, and the Visayas scattered between them.",
+      },
+      {
+        body: "The uneven coastlines are the point. A hand-drawn map records more than geography: it records what the maker remembers, exaggerates, overlooks, and recognizes. The notebook lines remain visible, the compass is improvised, and the signature stays on the page. Day 30 ends the challenge where cartography began—with a person making a place legible by hand.",
+      },
+    ],
+    publishedAt: "2026-11-30",
+  },
 };
 
 export const getDay = (day: number): DayContent | undefined => days[day];
