@@ -1062,7 +1062,12 @@ button:focus-visible {
   height: min(760px, 80vh);
   aspect-ratio: auto;
 }
-.map-stage.bleed .day-media-img,
+.map-stage.bleed .day-media-img {
+  width: 100%;
+  height: auto;
+  max-height: none;
+  object-fit: contain;
+}
 .map-stage.bleed .day-media-video {
   width: 100%;
   height: min(760px, 80vh);
